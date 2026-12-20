@@ -2,7 +2,7 @@ addon.name    = 'yalmgrid';
 addon.author  = 'budd';
 addon.version = '1.0';
 addon.desc    = 'Draws a world-space yalm grid on the ground around your character.';
-addon.link    = 'https://github.com/buddorz/ffxi-ashita-yalmgrid';
+addon.link    = 'https://github.com/buddorz/yalmgrid';
 
 require('common');
 local chat     = require('chat');
